@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智能操作星1号 交易績效報告</title>
+<meta name="description" content="幣安帶單員 智能操作星1号（公開帶單）跟單績效統計、月度報告與跟單試算">
+<link rel="stylesheet" href="assets/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="data.js"></script>
+</head>
+<body>
+<header class="header">
+  <div class="hb">
+    <button class="menu-btn" id="menuBtn" aria-label="選單">☰</button>
+    <div class="hlogo"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-8v4h2V4h-8v2h4l-6 6-4-4-7 7z"/></svg></div>
+    <div>
+      <div class="htitle">智能操作星1号 交易績效報告</div>
+      <div class="hsub">Binance Copy Trading · 公開資料統計</div>
+    </div>
+    <span class="hbadge" id="rangeBadge">—</span>
+  </div>
+  <div class="hright">
+    <span class="pill" id="updatedPill"><span class="dot"></span>最後更新：—</span>
+    <a class="bn-btn" target="_blank" rel="noopener" href="https://www.binance.com/zh-TC/copy-trading/lead-details/4892870556182209281">幣安帶單頁 ↗</a>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-group">
+      <span class="sidebar-group-label">報告</span>
+      <div class="nav-item" data-route="overview"><span class="nav-item-label">📊 總覽</span></div>
+      <div class="nav-item" data-route="sim"><span class="nav-item-label">🧮 跟單試算</span></div>
+    </div>
+    <div id="monthNav"></div>
+  </aside>
+  <main class="main" id="main"></main>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
